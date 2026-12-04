@@ -1,4 +1,4 @@
-FROM alpine:3.21
+FROM alpine:3.25
 
 COPY venstar-monitor /bin/
 
